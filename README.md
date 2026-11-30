@@ -1,6 +1,9 @@
 # Star-Combat-Official
 
 ## Development log
+### 11/30/2026
+**Created and added multiple songs**
+Created the songs: Empathy, A New World, and Cold Tears.
 ### 11/27/2026
 **Added Speed warning as a temporary fix to the clipping bug**
 
