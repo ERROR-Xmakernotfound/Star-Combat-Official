@@ -2,7 +2,7 @@
 
 ## Development log
 ### 12/6/2026
-**Finally got rid of the ciping bugs**
+**Finally got rid of the clipping bugs**
 
 The clipping bugs are finally fixed, how i did it was having a separate sprite for collisions. Before all of the collisions where controlled by the player's visual sprite, wich, (if you've played the game) literally moves all over the place on the screen, even when you aren't trying to move the player which caused a whole load of problems, so instead i made it so the player you see is only a visual display, the wings latch on to it and enemies detect that, however the walls use the hitbox for the player instead, since it doesn't move.
 
